@@ -17,7 +17,7 @@ Recepta reconstruïda a partir dels apunts manuscrits.
 
 ### Per al guisat
 
--   1kg de sèpia neta
+-   1 kg de sèpia neta
 -   1 ceba
 -   2 grans d'all
 -   3 tomàquets
@@ -49,8 +49,14 @@ Recepta reconstruïda a partir dels apunts manuscrits.
 5.  Salpebrar.
 6.  Barrejar-ho bé fins a obtenir una massa homogènia.
 7.  Formar les mandonguilles.
+
+   ![Mandonguilles formades](mandonguilles-formades.jpg)
+
 8.  Enfarinar-les lleugerament (Treure el sobrant).*
 9. Fregir-les en oli fins que quedin daurades per fora.
+
+   ![Mandonguilles fregides](mandonguilles-fregides.jpg)
+
 10. Retirar-les i reservar-les sobre paper absorbent.
 
 > **Nota:** *En aquest punt es poden congelar per una altra ocasió.
@@ -58,6 +64,9 @@ Recepta reconstruïda a partir dels apunts manuscrits.
 
 1.  Tallar la sèpia neta a trossos mida mossegada.
 2.  Saltar-la en una cassola amb una mica d'oli, a foc viu.
+
+    ![Sèpia saltant a la cassola](sepia-saltada.jpg)
+
 3.  Quan hagi agafat una mica de color, retirar-la i reservar-la.
 
 ### 3. Preparar els bolets
@@ -72,6 +81,8 @@ Recepta reconstruïda a partir dels apunts manuscrits.
 
 1.  A la mateixa cassola, aprofitant els sucs de la carn i la sèpia,
     afegir una mica més d'oli si cal.
+
+    ![Ceba, tomàquet, bolets i sèpia preparats per al sofregit](ingredients-sofregit.jpg)
 
 2.  Afegir els **alls picats**.
 3.  Sofregir la **ceba picada** a foc suau.
@@ -89,6 +100,8 @@ Recepta reconstruïda a partir dels apunts manuscrits.
 2.  Coure durant 10 min perque s'incorpori tot i es redueixi el brou.
 3.  Afegir la sèpia i la patata. Coure 10 min.
 4.  Afegir les **mandonguilles** i els bolets i continuar la cocció a foc lent durant 10 min.
+
+    ![Guisat de mandonguilles amb sèpia i bolets](guisat-acabat.jpg)
    
 
 ### 5. Fer la picada
