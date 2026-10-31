@@ -21,7 +21,7 @@
 
 ### Pollastre especiat
 
-- 2 pits de pollastre, tallats a tires curtes
+- 2 pits de pollastre (uns 250 g en total), tallats a tires curtes
 - Gingebre
 - Pebre vermell dolç
 - Nou moscada
@@ -49,12 +49,12 @@
 - Brou de pollastre (quantitat necessària per obtenir una salsa que lligui el farcit)
 - Oli d'oliva i sal
 
-### Per muntar i gratinar (opcional)
+### Per muntar i gratinar
 
 - Beixamel, per al fons i la superfície de la safata
 - Formatge ratllat per gratinar, si es vol
 
-> **El farcit original no porta formatge de cabra ni nata.** La **salsa de porro, ametlles i brou de pollastre substitueix la nata** per lligar el farcit. La beixamel i el formatge de gratinar són opcionals i corresponen a l'acabat, no al farcit.
+> **El farcit no porta formatge de cabra ni nata.** La salsa de porro, ametlles i brou de pollastre lliga el farcit. La beixamel es fa servir per muntar i cobrir els canelons; el formatge ratllat per gratinar és opcional.
 
 ## Elaboració
 
@@ -75,7 +75,7 @@
 
 1. Tallar els dos pits de pollastre a tires, com per a fajitas, però no gaire llargues.
 2. Barrejar-los amb gingebre, pebre vermell dolç, nou moscada, canyella, preparat mexicà, oli i sal al gust.
-3. Deixar macerar el pollastre (el temps exacte no es va registrar).
+3. Deixar macerar el pollastre un mínim de **30 minuts**.
 4. Saltar-lo en una paella o cassola calenta, preferiblement en tandes, fins que quedi daurat i ben cuit. Reservar.
 
 ### 3. Saltar els bolets
@@ -102,10 +102,10 @@
 
 ### 6. Muntar els canelons de crep
 
-1. Posar una capa fina de beixamel al fons d'una safata de forn, si se'n fa servir.
+1. Posar una capa fina de beixamel al fons d'una safata de forn.
 2. Repartir el farcit entre les creps, aproximadament dues per persona.
 3. Enrotllar-les com canelons i col·locar-les amb el tancament cap avall.
-4. Cobrir-les amb una mica de beixamel, opcionalment.
+4. Cobrir-les amb la resta de la beixamel.
 5. Tapar la safata i guardar-la a la nevera fins al moment de coure-la.
 
 ### 7. Escalfar i gratinar abans de servir
@@ -116,7 +116,7 @@
 4. Retirar l'alumini, afegir formatge ratllat si es vol i gratinar uns **5–8 minuts**, fins que la superfície es dauri.
 5. Servir de seguida.
 
-![Creps farcits coberts amb beixamel abans d'anar al forn](img/foto-creps-beixamel.jpg)
+<img src="img/foto-creps-beixamel.jpg" alt="Creps farcits coberts amb beixamel abans d'anar al forn" width="500">
 
 ## Consells i observacions
 
@@ -125,11 +125,3 @@
 - **Textura del farcit:** la salsa de porro i ametlles ha de lligar els ingredients, no inundar les creps.
 - **Vi ranci:** afegeix profunditat aromàtica als rovellons; deixar-lo reduir durant la cocció.
 - **Conservació:** refredar el farcit sense demora i refrigerar-lo dins de les dues hores posteriors a la cocció. Conservar les creps muntades tapades a la nevera fins al vespre.
-
-## Dades pendents per documentar una versió definitiva
-
-- Pes real dels dos pits de pollastre.
-- Quantitat d'ametlles i de brou de pollastre emprats a la salsa.
-- Quantitats i temps de maceració de les espècies.
-- Si finalment es va utilitzar beixamel i/o formatge per gratinar.
-- Resultat final després del gratinat: textura, gust i possibles ajustos.
